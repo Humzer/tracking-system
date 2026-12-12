@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795841553394,
+      "tag": "0000_create_relief_operations_workspace",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796122266652,
+      "tag": "0001_secure_team_invite_membership",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796924133172,
+      "tag": "0002_add_project_completion_workflow",
+      "breakpoints": true
+    }
+  ]
+}
